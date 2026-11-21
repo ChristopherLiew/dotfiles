@@ -19,21 +19,6 @@ flake8>=6.0.0
 # rich>=12.6.0 # rich is a dependency of typer
 typing-extensions>=4.0.0
 pydantic>=1.8.2
-
-# Data engineering
-apache-airflow>=2.4.3
-psycopg2>=2.9.3
-psycopg2-binary>=2.9.5
-SQLAlchemy>=1.4.40
-pyarrow>=7.0.0
-pyspark>=3.3.1
-apache-flink>=1.16.0
-kafka-python>=2.0.2
-great-expectations>=0.13.38
-elasticsearch>=7.17.7
-elasticsearch-dsl>=7.4.0
-
-# ML libraries
 torch>=1.10.0
 torch-metrics>=0.6.0
 transformers>=4.12.5
@@ -44,9 +29,3 @@ spacy>=3.2.0
 scikit-learn>=1.0.1
 statsmodels>=0.13.0
 ray>=1.9.0
-
-# Visualisation
-altair>=4.2.0
-matplotlib>=3.6.2
-plotly-dash==2.6.2
-plotly-express>=0.4.1
